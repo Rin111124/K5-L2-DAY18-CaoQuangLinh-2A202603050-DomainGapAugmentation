@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 - **MSSV** 2A202603050
-- **Fork GitHub** [Repo Day 18](https://github.com/Rin111124/K5-L2-Lab-Day18-CaoQuangLinh-2A202603050-DomainGap-Augmentation)
+- **Fork GitHub** [Repo Day 18](https://github.com/Rin111124/K5-L2-DAY18-CaoQuangLinh-2A202603050-DomainGapAugmentation)
 - **Môi trường train** Windows trên máy cá nhân, CPU AMD Ryzen 5 5600H.
 
 ## 1. Dữ liệu và rà nhãn
