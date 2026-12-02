@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh CARLA có thể giúp mô hình nhận diện người và xe trên ảnh thật tốt hơn.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

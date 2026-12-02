@@ -1,0 +1,15 @@
+{
+  "note": "Ghép mosaic có thể giúp nhận diện các vật thể nhỏ nhờ thay đổi kích thước của chúng trong ảnh train.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

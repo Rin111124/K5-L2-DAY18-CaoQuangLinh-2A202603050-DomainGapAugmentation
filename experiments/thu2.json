@@ -1,0 +1,12 @@
+{
+  "note": "Giảm từ 200 xuống 100 ảnh CARLA có thể giúp mô hình học nhiều hơn từ các cảnh đường thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
